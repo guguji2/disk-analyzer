@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mvn compile:*)",
+      "Bash(cmd.exe /c \"where mvn\" 2>&1)"
+    ]
+  }
+}

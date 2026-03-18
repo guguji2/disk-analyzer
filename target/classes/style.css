@@ -1,0 +1,188 @@
+/* DiskSight 样式表 */
+
+.root {
+    -fx-font-family: "Microsoft YaHei", "Segoe UI", sans-serif;
+    -fx-font-size: 13px;
+    -fx-base: #f5f5f5;
+    -fx-background: #fafafa;
+}
+
+/* 标签页 */
+.tab-pane > .tab-header-area > .tab-header-background {
+    -fx-background-color: #2b2d42;
+}
+
+.tab-pane > .tab-header-area .tab {
+    -fx-background-color: #3a3d5c;
+    -fx-padding: 8 20;
+}
+
+.tab-pane > .tab-header-area .tab:selected {
+    -fx-background-color: #5c6bc0;
+}
+
+.tab-pane > .tab-header-area .tab .tab-label {
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
+
+/* 进度条 */
+.progress-bar > .bar {
+    -fx-background-color: #5c6bc0;
+    -fx-background-radius: 4;
+    -fx-background-insets: 1;
+}
+
+.progress-bar > .track {
+    -fx-background-color: #e0e0e0;
+    -fx-background-radius: 4;
+}
+
+.progress-bar-warning > .bar {
+    -fx-background-color: #ff9800;
+}
+
+.progress-bar-danger > .bar {
+    -fx-background-color: #f44336;
+}
+
+.progress-bar-success > .bar {
+    -fx-background-color: #4caf50;
+}
+
+/* 表格 */
+.table-view {
+    -fx-border-color: #e0e0e0;
+    -fx-border-radius: 4;
+}
+
+.table-view .column-header {
+    -fx-background-color: #eceff1;
+    -fx-border-color: #cfd8dc;
+    -fx-padding: 6 8;
+}
+
+.table-view .column-header .label {
+    -fx-font-weight: bold;
+    -fx-text-fill: #37474f;
+}
+
+.table-view .table-row-cell:odd {
+    -fx-background-color: #f5f5f5;
+}
+
+.table-view .table-row-cell:selected {
+    -fx-background-color: #c5cae9;
+}
+
+/* TreeTableView */
+.tree-table-view {
+    -fx-border-color: #e0e0e0;
+    -fx-border-radius: 4;
+}
+
+.tree-table-view .column-header {
+    -fx-background-color: #eceff1;
+    -fx-border-color: #cfd8dc;
+    -fx-padding: 6 8;
+}
+
+.tree-table-view .column-header .label {
+    -fx-font-weight: bold;
+    -fx-text-fill: #37474f;
+}
+
+/* 按钮 */
+.button {
+    -fx-background-color: #5c6bc0;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-padding: 8 16;
+    -fx-background-radius: 4;
+    -fx-cursor: hand;
+}
+
+.button:hover {
+    -fx-background-color: #3f51b5;
+}
+
+.button:pressed {
+    -fx-background-color: #303f9f;
+}
+
+.button-danger {
+    -fx-background-color: #f44336;
+}
+
+.button-danger:hover {
+    -fx-background-color: #d32f2f;
+}
+
+/* 状态栏 */
+.status-bar {
+    -fx-background-color: #eceff1;
+    -fx-padding: 4 12;
+    -fx-border-color: #cfd8dc;
+    -fx-border-width: 1 0 0 0;
+}
+
+/* 磁盘卡片 */
+.disk-card {
+    -fx-background-color: white;
+    -fx-border-color: #e0e0e0;
+    -fx-border-radius: 6;
+    -fx-background-radius: 6;
+    -fx-padding: 16;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.08), 4, 0, 0, 1);
+}
+
+/* 变化颜色 */
+.text-grow {
+    -fx-text-fill: #f44336;
+    -fx-font-weight: bold;
+}
+
+.text-shrink {
+    -fx-text-fill: #4caf50;
+    -fx-font-weight: bold;
+}
+
+.text-added {
+    -fx-text-fill: #ff9800;
+    -fx-font-weight: bold;
+}
+
+.text-removed {
+    -fx-text-fill: #9e9e9e;
+    -fx-font-weight: bold;
+}
+
+.text-deletable {
+    -fx-text-fill: #e65100;
+    -fx-font-weight: bold;
+}
+
+/* ComboBox */
+.combo-box {
+    -fx-background-color: white;
+    -fx-border-color: #bdbdbd;
+    -fx-border-radius: 4;
+    -fx-background-radius: 4;
+}
+
+/* 标题标签 */
+.title-label {
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #2b2d42;
+}
+
+.subtitle-label {
+    -fx-font-size: 14px;
+    -fx-text-fill: #616161;
+}
+
+/* 卡片 hover */
+.disk-card:hover {
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.15), 8, 0, 0, 2);
+}
